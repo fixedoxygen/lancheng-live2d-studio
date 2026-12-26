@@ -1,6 +1,6 @@
 # Risk Control, IP Compliance & Privacy Architecture
 
-This document defines the mandatory risk-control guardrails built into **Lumia Live2D Studio** (both Web Demo and Desktop builds).
+This document defines the mandatory risk-control guardrails built into **Lancheng Live2D Studio** (both Web Demo and Desktop builds).
 
 ## 1. Clean-Room Engine & Dependency Hygiene
 - **No Proprietary SDK Redistribution**: The engine does **not** embed, link, or redistribute Live2D Cubism SDK Core libraries or proprietary `.moc3` compilers.

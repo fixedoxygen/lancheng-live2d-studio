@@ -1,5 +1,9 @@
 # 岚澄 · Lancheng Live2D Studio
 
+<p align="center">
+  <strong>简体中文</strong> | <a href="README.en.md">English</a>
+</p>
+
 **风控合规优先的 AI 一键转 Live2D 生成工坊 & 原创数字人舞台（零 SDK · WebGPU/WebGL2 双后端 · See-through 语义精拆 · 物理抓拽 · 标准分层 PSD 导出）**
 
 本项目采用「**一套核心引擎、双端共用（Web 在线试玩 + Tauri 桌面端）、双出口分发（内置数字人 + Cubism/VTube/Inochi2D 开放格式入口）**」架构设计，同时在开源协议与版权合规上执行严格的双协议隔离。
