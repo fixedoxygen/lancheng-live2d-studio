@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@lumia/core-engine": ["../../packages/core-engine/src/index.ts"],
+      "@lumia/psd-exporter": ["../../packages/psd-exporter/src/index.ts"],
+      "@lumia/ai-pipeline": ["../../packages/ai-pipeline/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "../../packages/*/src/**/*.ts"]
+}

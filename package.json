@@ -1,0 +1,25 @@
+{
+  "name": "lumia-live2d-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Risk-controlled AI One-Click Image-to-Live2D Studio & Built-in Digital Human (WebGPU/WebGL2 + Grab Physics + PSD Export)",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=apps/web run dev",
+    "build": "npm --workspace=apps/web run build",
+    "preview": "npm --workspace=apps/web run preview",
+    "test": "node --test packages/psd-exporter/test/*.test.ts packages/core-engine/test/*.test.ts packages/ai-pipeline/test/*.test.ts"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.50",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.5.0"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "name": "绯岚（See-through 精拆）",
+  "width": 1024,
+  "height": 1024,
+  "previewUrl": "./samples/seethrough-demo/preview.jpg",
+  "sourceEngine": "shitagaki-lab/see-through (MPS bfloat16 offline, 2m48s)",
+  "layers": [
+    {
+      "id": "st_back_hair",
+      "name": "back hair",
+      "file": "00_back_hair.png",
+      "bbox": [
+        316,
+        62,
+        707,
+        539
+      ],
+      "zOrder": 0,
+      "depthMedian": 0.9686274528503418
+    },
+    {
+      "id": "st_handwear_l",
+      "name": "handwear-l",
+      "file": "01_handwear_l.png",
+      "bbox": [
+        576,
+        302,
+        787,
+        777
+      ],
+      "zOrder": 1,
+      "depthMedian": 0.8549019694328308
+    },
+    {
+      "id": "st_handwear_r",
+      "name": "handwear-r",
+      "file": "02_handwear_r.png",
+      "bbox": [
+        237,
+        302,
+        446,
+        777
+      ],
+      "zOrder": 2,
+      "depthMedian": 0.8392156958580017
+    },
+    {
+      "id": "st_legwear",
+      "name": "legwear",
+      "file": "03_legwear.png",
+      "bbox": [
+        387,
+        695,
+        636,
+        1024
+      ],
+      "zOrder": 3,
+      "depthMedian": 0.772549033164978
+    },
+    {
+      "id": "st_bottomwear",
+      "name": "bottomwear",
+      "file": "04_bottomwear.png",
+      "bbox": [
+        333,
+        536,
+        691,
+        849
+      ],
+      "zOrder": 4,
+      "depthMedian": 0.658823549747467
+    },
+    {
+      "id": "st_neck",
+      "name": "neck",
+      "file": "05_neck.png",
+      "bbox": [
+        480,
+        225,
+        545,
+        304
+      ],
+      "zOrder": 5,
+      "depthMedian": 0.6549019813537598
+    },
+    {
+      "id": "st_topwear",
+      "name": "topwear",
+      "file": "06_topwear.png",
+      "bbox": [
+        394,
+        265,
+        629,
+        634
+      ],
+      "zOrder": 6,
+      "depthMedian": 0.5882353186607361
+    },
+    {
+      "id": "st_ears_l",
+      "name": "ears-l",
+      "file": "07_ears_l.png",
+      "bbox": [
+        559,
+        185,
+        587,
+        230
+      ],
+      "zOrder": 7,
+      "depthMedian": 0.4470587968826294
+    },
+    {
+      "id": "st_ears_r",
+      "name": "ears-r",
+      "file": "08_ears_r.png",
+      "bbox": [
+        436,
+        184,
+        463,
+        230
+      ],
+      "zOrder": 8,
+      "depthMedian": 0.4431372880935669
+    },
+    {
+      "id": "st_earwear",
+      "name": "earwear",
+      "file": "09_earwear.png",
+      "bbox": [
+        452,
+        222,
+        571,
+        252
+      ],
+      "zOrder": 9,
+      "depthMedian": 0.43529412150382996
+    },
+    {
+      "id": "st_eyebrow_r",
+      "name": "eyebrow-r",
+      "file": "10_eyebrow_r.png",
+      "bbox": [
+        452,
+        169,
+        500,
+        181
+      ],
+      "zOrder": 10,
+      "depthMedian": 0.39215683937072754
+    },
+    {
+      "id": "st_eyebrow_l",
+      "name": "eyebrow-l",
+      "file": "11_eyebrow_l.png",
+      "bbox": [
+        524,
+        170,
+        570,
+        180
+      ],
+      "zOrder": 11,
+      "depthMedian": 0.3745098114013672
+    },
+    {
+      "id": "st_face",
+      "name": "face",
+      "file": "12_face.png",
+      "bbox": [
+        446,
+        103,
+        580,
+        274
+      ],
+      "zOrder": 12,
+      "depthMedian": 0.3686274588108063
+    },
+    {
+      "id": "st_nose",
+      "name": "nose",
+      "file": "13_nose.png",
+      "bbox": [
+        504,
+        209,
+        519,
+        232
+      ],
+      "zOrder": 13,
+      "depthMedian": 0.36762747168540955
+    },
+    {
+      "id": "st_mouth",
+      "name": "mouth",
+      "file": "14_mouth.png",
+      "bbox": [
+        497,
+        234,
+        526,
+        255
+      ],
+      "zOrder": 14,
+      "depthMedian": 0.3294117748737335
+    },
+    {
+      "id": "st_eyewhite_r",
+      "name": "eyewhite-r",
+      "file": "15_eyewhite_r.png",
+      "bbox": [
+        460,
+        185,
+        494,
+        208
+      ],
+      "zOrder": 15,
+      "depthMedian": 0.2901960611343384
+    },
+    {
+      "id": "st_eyewhite_l",
+      "name": "eyewhite-l",
+      "file": "16_eyewhite_l.png",
+      "bbox": [
+        530,
+        184,
+        563,
+        208
+      ],
+      "zOrder": 16,
+      "depthMedian": 0.2901960611343384
+    },
+    {
+      "id": "st_eyelash_l",
+      "name": "eyelash-l",
+      "file": "17_eyelash_l.png",
+      "bbox": [
+        527,
+        180,
+        573,
+        206
+      ],
+      "zOrder": 17,
+      "depthMedian": 0.2764706015586853
+    },
+    {
+      "id": "st_eyelash_r",
+      "name": "eyelash-r",
+      "file": "18_eyelash_r.png",
+      "bbox": [
+        450,
+        180,
+        496,
+        207
+      ],
+      "zOrder": 18,
+      "depthMedian": 0.2745097875595093
+    },
+    {
+      "id": "st_irides_l",
+      "name": "irides-l",
+      "file": "19_irides_l.png",
+      "bbox": [
+        534,
+        182,
+        555,
+        206
+      ],
+      "zOrder": 19,
+      "depthMedian": 0.24705880880355835
+    },
+    {
+      "id": "st_irides_r",
+      "name": "irides-r",
+      "file": "20_irides_r.png",
+      "bbox": [
+        469,
+        183,
+        489,
+        206
+      ],
+      "zOrder": 20,
+      "depthMedian": 0.2235293984413147
+    },
+    {
+      "id": "st_front_hair",
+      "name": "front hair",
+      "file": "21_front_hair.png",
+      "bbox": [
+        401,
+        74,
+        603,
+        388
+      ],
+      "zOrder": 21,
+      "depthMedian": 0.10588235408067703
+    }
+  ]
+}

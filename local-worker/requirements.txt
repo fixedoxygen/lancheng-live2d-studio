@@ -1,0 +1,12 @@
+# Core Web API & Image Processing (required)
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pillow>=10.4.0
+numpy>=1.26.0
+opencv-python-headless>=4.10.0
+
+# Optional Neural Matting / Inpainting / Depth (install for GPU-grade quality)
+# rembg>=2.0.59          # BiRefNet / ISNet-Anime hair-strand matting
+# simple-lama-inpainting # LaMa amodal occlusion inpainting
+# torch>=2.4.0           # CUDA / Apple MPS acceleration
+# transformers>=4.45.0   # Depth-Anything / Marigold depth & normal estimation
